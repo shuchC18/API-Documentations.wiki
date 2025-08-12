@@ -29,9 +29,9 @@ I would appreciate feedback on:
 ## f. Use of Generative AI Tools
 
 ### i. Prompts Provided to the Tool
-> Help me create a professional outline and structure for a technical article on how to create an end-to-end data pipeline using a raw dataset in order to prepare data for data analysis. Target technical and non-technical audience and include headings, subheadings, and example explanations.
+- Help me create a professional outline and structure for a technical article on how to create an end-to-end data pipeline using a raw dataset in order to prepare data for data analysis. Target technical and non-technical audience and include headings, subheadings, and example explanations.
 
-> Create a generic assessment that checks whether or not the reader understood the topic explained in the article. This can be a multiple choice, fill in the blank, or very short coding question.
+- Create a generic assessment that checks whether or not the reader understood the topic explained in the article. This can be a multiple choice, fill in the blank, or very short coding question.
 
 ### ii. Responses from the Tool
 The tool provided:
