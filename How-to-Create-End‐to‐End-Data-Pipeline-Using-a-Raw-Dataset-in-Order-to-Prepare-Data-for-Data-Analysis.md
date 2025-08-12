@@ -1,2 +1,73 @@
-Data analysis is a process of extracting meaningful insights from raw datasets by transforming and reviewing them thoroughly. The analytical insights aid in uncovering hidden data patterns and better-decision making for business growth. In order to generate informative analytical insights, you must first prepare data in a way that it can generate accurate outputs on analysis.
+Data analysis is a process of extracting meaningful insights from raw datasets by transforming and reviewing them thoroughly. The analytical insights aid in uncovering hidden data patterns and better-decision making for business growth. 
+
+You cannot directly use raw data for analysis as it can be messy and generate unreliable results. To resolve this issue, you must opt for data preparation which involves processing raw data into a usable format. This is where data pipelines come into picture. A data pipeline refers to series of steps used to ingest and process raw data to make it ready for analysis.
+
+Let's look in detail how to develop an end-to-end data pipeline to prepare data for analysis using Python. To do this, we will be using a sample credit card customer dataset named 'BankChurners'.
+
+## Steps to Create End‐to‐End Data Pipeline Using a Raw Dataset in Order to Prepare Data for Data Analysis
+
+### Step 1: Import Necessary Libraries
+First, call all the essential libraries that you will require to prepare and analyze your data.
+
+```
+import numpy as np
+import pandas as pd
+import matplotlib.pyplot as plt
+import seaborn as sns
+```
+
+### Step 2: Data Ingestion
+Next, load your dataset into Python environment like Jupyter notebook as shown here:
+
+```
+data = pd.read_csv("BankChurners.csv")
+
+data.head() #Preview data
+```
+### Step 3: Preliminary EDA
+
+In this step, we will perform preliminary exploratory data analysis (EDA) to understand the data structure and generate a statistical summary of our dataset.
+
+```
+data.shape #To find number of columns and rows
+
+data.info() #Identify numeric and categorical columns
+
+data.describe() #Statistical summary
+
+data.isnull().sum() #Check for null values
+```
+This dataset does not contain null values.
+
+### Step 4: Data Visualization
+After performing preliminary EDA, data cleaninng and trnasformation, you can visualize your prepared dataset. Here, the given dataset does not require cleaning and transformation as it does not contain null, duplicate, or outlier values. So, let's visualize our prepared data. For ease of operations, we will first separate numeric and categorical columns as shown below:
+
+```
+# Separate numeric and categorical columns
+numeric_cols = data.select_dtypes(include=['number']).columns
+categorical_cols = data.select_dtypes(exclude=['number']).columns
+```
+This is visual for customer churn prediction that shows number of existing vs attrited customers.
+```
+sns.countplot(x='Attrition_Flag', data=data)
+plt.title('Customer Churn Distribution')
+plt.xlabel('Churn (0 = Existing, 1 = Attrited)')
+plt.ylabel('Count')
+plt.show()
+```
+
+The below visual shows a correlation heatmap between numerical features to show positive or negative correlations.
+
+```
+# 2. Correlation Heatmap (numeric features only)
+plt.figure(figsize=(10, 6))
+sns.heatmap(data[numeric_cols].corr(), cmap='coolwarm', annot=False)
+plt.title('Correlation Heatmap')
+plt.show()
+```
+This completes the step-by-step process of building a robust data pipeline to prepare data for analysis. After analysis, if you want to build a machine learning pipeline, you can perform feature encoding for categorical values and scale numerical features during data preparation.
+
+## Conclusion
+
+
 
