@@ -24,6 +24,8 @@ data = pd.read_csv("BankChurners.csv")
 
 data.head() #Preview data
 ```
+![Screenshot showing dataset](https://github.com/user-attachments/assets/96e90cb4-345b-402f-bec3-19e08c061cdd)
+
 ### Step 3: Preliminary EDA
 
 In this step, we will perform preliminary exploratory data analysis (EDA) to understand the data structure and generate a statistical summary of our dataset.
@@ -32,11 +34,19 @@ In this step, we will perform preliminary exploratory data analysis (EDA) to und
 data.shape #To find number of columns and rows
 
 data.info() #Identify numeric and categorical columns
+```
+![Screenshot 3](https://github.com/user-attachments/assets/506bf0e7-924e-4357-ae96-56f124dc4fe9)
 
+```
 data.describe() #Statistical summary
+```
+![Screenshot 4](https://github.com/user-attachments/assets/dacec38c-6e65-4469-949f-d7ea417f4d3e)
 
+```
 data.isnull().sum() #Check for null values
 ```
+![Screenshot 5](https://github.com/user-attachments/assets/39267780-b81a-4918-9708-40b6b427fa21)
+
 This dataset does not contain null values.
 
 ### Step 4: Data Visualization
@@ -55,6 +65,7 @@ plt.xlabel('Churn (0 = Existing, 1 = Attrited)')
 plt.ylabel('Count')
 plt.show()
 ```
+![Screenshot 6](https://github.com/user-attachments/assets/74ea550a-c34f-4a49-a00b-6c30b332443f)
 
 The below visual shows a correlation heatmap between numerical features to show positive or negative correlations.
 
@@ -65,6 +76,8 @@ sns.heatmap(data[numeric_cols].corr(), cmap='coolwarm', annot=False)
 plt.title('Correlation Heatmap')
 plt.show()
 ```
+![Screenshot showing correlation heatmap](https://github.com/user-attachments/assets/1e434d73-18a4-4d5f-9821-9c84e37302a5)
+
 This completes the step-by-step process of building a robust data pipeline to prepare data for analysis. After analysis, if you want to build a machine learning pipeline, you can perform feature encoding for categorical values and scale numerical features during data preparation.
 
 ## Conclusion
