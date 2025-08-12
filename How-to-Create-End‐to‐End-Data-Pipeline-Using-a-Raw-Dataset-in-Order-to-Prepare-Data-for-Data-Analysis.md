@@ -68,6 +68,22 @@ plt.show()
 This completes the step-by-step process of building a robust data pipeline to prepare data for analysis. After analysis, if you want to build a machine learning pipeline, you can perform feature encoding for categorical values and scale numerical features during data preparation.
 
 ## Conclusion
+Data preparation is crucial to perform effective data analytics for well-informed business decision-making. This article comprehensively explains how to create a data pipeline to prepare data for analysis using basic Python libraries. We called a sample dataset to perform preliminary EDA and visualize critical data for analysis. This workflow can be further expanded to include feature engineering, model training and hyperparameter tuning to develop machine learning pipelines.
 
+## Assesment
+
+**Q1.** Which step usually comes **first** in a typical data analysis workflow?  
+- A) Model evaluation  
+- B) Data preprocessing  
+- C) Model training  
+- D) Feature selection  
+
+**Q2.** In Python’s Pandas library, the method used to check the first few rows of a DataFrame is `______`.  
+
+**Q3.** If a column contains values like `"Red"`, `"Blue"`, `"Green"`, it is considered:  
+- A) Numerical data  
+- B) Categorical data  
+
+**Q4.** Write one line of Python code to find missing values in a DataFrame `data`.
 
 
